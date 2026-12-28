@@ -1,0 +1,17 @@
+# Python virtual environment & cache
+venv/
+__pycache__/
+*.pyc
+
+# Local Hugging Face model weights (large binary files)
+models/qwen-story-llm/
+models/qwen3-tts-voicedesign/
+
+# SQLite database & generated story audio files
+backend/database/*.db
+backend/database/audio/*.wav
+
+# Next.js frontend dependencies & build output
+frontend/node_modules/
+frontend/.next/
+frontend/out/

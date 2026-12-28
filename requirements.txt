@@ -1,0 +1,24 @@
+# =====================================================================
+# Kids Storyteller App - Python Dependencies (CPU-Only Optimized)
+# Target Machine: Windows 10/11 | Intel Core i5-1145G7 | 16 GB RAM | No GPU
+# Recommended Python version: Python 3.11 (py -3.11 -m venv venv)
+# =====================================================================
+
+# Force PyTorch to install lightweight CPU-only wheels instead of 2.5 GB CUDA wheels
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+# AI Model & Audio Processing Libraries
+torch
+torchaudio
+transformers
+accelerate
+huggingface_hub
+qwen-tts
+soundfile
+numpy
+
+# FastAPI Backend & ASGI Server
+fastapi
+uvicorn[standard]
+pydantic
+httpx
